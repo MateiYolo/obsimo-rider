@@ -90,6 +90,7 @@ function page({ lang, meta, body, date }) {
 <title>OBSIMO — ${esc(meta.title)}</title>
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/style.css">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="1d9c38e3-5698-4786-ab14-2f679701b935" data-domains="obsimo.com,www.obsimo.com"></script>
 </head>
 <body>
 <nav class="bar">
